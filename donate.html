@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Donate to DTYN - Support youth empowerment across Africa. Your contribution helps us train leaders, entrepreneurs, and changemakers.">
+  <meta name="theme-color" content="#2E7D32">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232E7D32'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-family='Arial'%3ED%3C/text%3E%3C/svg%3E">
+  <title>Donate | DTYN - Dice Thrive Youth Network</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="loading-screen" role="status" aria-label="Loading"><div class="loading-spinner"></div><span class="sr-only">Loading...</span></div>
+  <div class="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <div class="search-overlay" role="dialog" aria-label="Search" aria-hidden="true">
+    <div class="search-container">
+      <div class="search-input-wrapper" style="position: relative;">
+        <i class="fas fa-search search-icon"></i>
+        <input type="search" class="search-input" placeholder="Search DTYN..." aria-label="Search">
+      </div>
+    </div>
+    <button class="search-close" aria-label="Close search"><i class="fas fa-times"></i></button>
+  </div>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-inner">
+      <a href="../index.html" class="logo" aria-label="DTYN Home"><div class="logo-icon">D</div><span>DTYN</span></a>
+      <ul class="nav-links" role="menubar">
+        <li role="none"><a href="../index.html" role="menuitem">Home</a></li>
+        <li role="none"><a href="about.html" role="menuitem">About</a></li>
+        <li role="none"><a href="programs.html" role="menuitem">Programs</a></li>
+        <li role="none"><a href="impact.html" role="menuitem">Impact</a></li>
+        <li role="none"><a href="news.html" role="menuitem">News</a></li>
+        <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="search-btn" aria-label="Open search"><i class="fas fa-search"></i></button>
+        <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+        <a href="donate.html" class="btn btn-primary btn-sm">Donate</a>
+        <button class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Support Our Mission</h1>
+      <p>Your donation directly empowers young people across Africa. Every contribution creates opportunities, builds skills, and transforms communities.</p>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <div class="breadcrumbs-inner">
+        <a href="../index.html">Home</a>
+        <span class="separator">/</span>
+        <span class="current">Donate</span>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section section-alt" aria-labelledby="donate-heading">
+    <div class="container">
+      <div class="section-header reveal" data-aos="fade-up">
+        <span class="section-label">Make a Difference</span>
+        <h2 id="donate-heading">Choose Your Impact</h2>
+        <p>Your generosity fuels our programs. Select an amount that works for you, or choose a specific program to support.</p>
+      </div>
+
+      <div class="donate-options">
+        <div class="donate-card reveal" data-aos="fade-up" data-aos-delay="0">
+          <div class="donate-amount">$25</div>
+          <h4>Seed Supporter</h4>
+          <p>Provides learning materials for one youth in our Digital Skills program for a month.</p>
+          <button class="btn btn-primary" onclick="handleDonation(25)" style="width: 100%;">
+            <i class="fas fa-heart"></i> Donate $25
+          </button>
+        </div>
+        <div class="donate-card reveal" data-aos="fade-up" data-aos-delay="100">
+          <div class="donate-amount">$50</div>
+          <h4>Growth Partner</h4>
+          <p>Funds one month of mentorship and leadership training for a young entrepreneur.</p>
+          <button class="btn btn-primary" onclick="handleDonation(50)" style="width: 100%;">
+            <i class="fas fa-heart"></i> Donate $50
+          </button>
+        </div>
+        <div class="donate-card reveal" data-aos="fade-up" data-aos-delay="200">
+          <div class="donate-amount">$100</div>
+          <h4>Impact Champion</h4>
+          <p>Sponsors a complete leadership development workshop for 10 young people.</p>
+          <button class="btn btn-primary" onclick="handleDonation(100)" style="width: 100%;">
+            <i class="fas fa-heart"></i> Donate $100
+          </button>
+        </div>
+        <div class="donate-card reveal" data-aos="fade-up" data-aos-delay="0">
+          <div class="donate-amount">$250</div>
+          <h4>Community Builder</h4>
+          <p>Funds a community development project led by youth in a rural area.</p>
+          <button class="btn btn-primary" onclick="handleDonation(250)" style="width: 100%;">
+            <i class="fas fa-heart"></i> Donate $250
+          </button>
+        </div>
+        <div class="donate-card reveal" data-aos="fade-up" data-aos-delay="100">
+          <div class="donate-amount">$500</div>
+          <h4>Transformation Leader</h4>
+          <p>Provides a full scholarship for one youth through our Launching Leaders program.</p>
+          <button class="btn btn-primary" onclick="handleDonation(500)" style="width: 100%;">
+            <i class="fas fa-heart"></i> Donate $500
+          </button>
+        </div>
+        <div class="donate-card reveal" data-aos="fade-up" data-aos-delay="200">
+          <div class="donate-amount">Custom</div>
+          <h4>Your Choice</h4>
+          <p>Choose any amount that feels right for you. Every dollar makes a difference.</p>
+          <button class="btn btn-accent" onclick="handleDonation('custom')" style="width: 100%;">
+            <i class="fas fa-heart"></i> Custom Amount
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="transparency-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal-left" data-aos="fade-right">
+          <span class="section-label">Trust & Transparency</span>
+          <h2 id="transparency-heading">Where Your Money Goes</h2>
+          <p>We are committed to financial transparency. Every donation is tracked and reported. Our annual reports and financial statements are publicly available in our Transparency Centre.</p>
+          <ul style="margin: var(--space-lg) 0; padding-left: var(--space-lg);">
+            <li style="margin-bottom: var(--space-sm); color: var(--text-secondary);"><i class="fas fa-check-circle text-accent" style="margin-right: var(--space-sm);"></i> 85% goes directly to programs</li>
+            <li style="margin-bottom: var(--space-sm); color: var(--text-secondary);"><i class="fas fa-check-circle text-accent" style="margin-right: var(--space-sm);"></i> 10% supports operations</li>
+            <li style="margin-bottom: var(--space-sm); color: var(--text-secondary);"><i class="fas fa-check-circle text-accent" style="margin-right: var(--space-sm);"></i> 5% invested in fundraising</li>
+          </ul>
+          <a href="transparency.html" class="btn btn-secondary"><i class="fas fa-file-alt"></i> View Annual Reports</a>
+        </div>
+        <div class="reveal-right" data-aos="fade-left">
+          <div class="about-image"><div class="about-image-placeholder"><i class="fas fa-hand-holding-usd"></i></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="other-ways-heading">
+    <div class="container">
+      <div class="section-header reveal" data-aos="fade-up">
+        <span class="section-label">More Ways to Give</span>
+        <h2 id="other-ways-heading">Other Ways to Support</h2>
+        <p>Beyond financial contributions, there are many ways to help us empower youth across Africa.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card reveal" data-aos="fade-up" data-aos-delay="0">
+          <div class="card-icon"><i class="fas fa-hands-helping"></i></div>
+          <h3 class="card-title">Volunteer</h3>
+          <p class="card-text">Share your skills and time. We need mentors, trainers, event organizers, and more.</p>
+          <a href="volunteer.html" class="program-link">Become a Volunteer <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="card reveal" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon"><i class="fas fa-handshake"></i></div>
+          <h3 class="card-title">Partner With Us</h3>
+          <p class="card-text">Organizations can partner with us to expand our reach and impact across Africa.</p>
+          <a href="partners.html" class="program-link">Explore Partnerships <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="card reveal" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon"><i class="fas fa-bullhorn"></i></div>
+          <h3 class="card-title">Spread the Word</h3>
+          <p class="card-text">Follow us on social media and share our mission with your network.</p>
+          <a href="contact.html" class="program-link">Connect With Us <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo" aria-label="DTYN Home"><div class="logo-icon">D</div><span>DTYN</span></a>
+          <p>Dice Thrive Youth Network empowers Africa's youth through leadership, innovation, and community development.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Programs</h4>
+          <div class="footer-links">
+            <a href="programs.html">Leadership</a>
+            <a href="programs.html">Entrepreneurship</a>
+            <a href="programs.html">Digital Skills</a>
+            <a href="programs.html">Climate Action</a>
+            <a href="programs.html">Agriculture</a>
+            <a href="programs.html">Health & Wellness</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Organization</h4>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="about.html">Vision & Mission</a>
+            <a href="about.html">D.I.C.E Principles</a>
+            <a href="impact.html">Impact</a>
+            <a href="governance.html">Governance</a>
+            <a href="careers.html">Careers</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Get Involved</h4>
+          <div class="footer-links">
+            <a href="volunteer.html">Volunteer</a>
+            <a href="membership.html">Membership</a>
+            <a href="partners.html">Partner With Us</a>
+            <a href="donate.html">Donate</a>
+            <a href="contact.html">Contact</a>
+            <a href="news.html">News & Events</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span class="current-year">2026</span> Dice Thrive Youth Network. All rights reserved.</p>
+        <p><a href="transparency.html">Transparency Centre</a> | <a href="publications.html">Publications</a> | <a href="privacy.html">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="../js/main.js"></script>
+  <script>AOS.init({ duration: 600, once: true, offset: 100, disable: function() { return window.innerWidth < 768; } });</script>
+</body>
+</html>
